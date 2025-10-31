@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
@@ -23,9 +24,21 @@ namespace ResourceDictionarySample
     /// </summary>
     public sealed partial class MainWindow : Window
     {
+        ObservableCollection<MyModelClass> collection;
         public MainWindow()
         {
             InitializeComponent();
+            collection = [];
+
+            for (int i = 0; i < 10; i++)
+            {
+                MyModelClass myModelClass = new()
+                {
+                    Name = "Eduardo!"
+                };
+
+                collection.Add(myModelClass);
+            }
         }
     }
 }

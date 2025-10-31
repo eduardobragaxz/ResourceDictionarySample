@@ -4,6 +4,11 @@
                     xmlns:local="using:ResourceDictionarySample"
                     x:Class="ResourceDictionarySample.MyResourceDictionary">
 
-    <DataTemplate x:Key="MyDataTemplate" />
+    <DataTemplate x:DataType="local:MyModelClass"
+                  x:Key="MyDataTemplate">
+
+        <TextBlock Text="{x:Bind Name}" />
+
+    </DataTemplate>
 
 </ResourceDictionary>
