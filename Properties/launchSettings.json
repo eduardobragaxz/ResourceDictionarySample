@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ResourceDictionarySample (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ResourceDictionarySample (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
